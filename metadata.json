@@ -1,0 +1,6 @@
+{
+  "name": "OmniAI Automation Hub",
+  "description": "Enterprise-grade AI automation platform for connecting services and autonomous task execution.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
